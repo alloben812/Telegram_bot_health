@@ -1,0 +1,25 @@
+{
+  ".claude/settings.json": {
+    "created": true
+  },
+  ".codex/hooks.json": {
+    "created": true
+  },
+  ".gitignore": {
+    "created": false,
+    "managed": false,
+    "newline": true
+  },
+  "AGENTS.md": {
+    "created": false,
+    "managed": true,
+    "newline": true,
+    "separator": "\n"
+  },
+  "CLAUDE.md": {
+    "created": false,
+    "managed": true,
+    "newline": true,
+    "separator": "\n"
+  }
+}
